@@ -557,3 +557,33 @@ img {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+
+/* Project demo links */
+.project-card__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+  min-height: 44px;
+  padding: 0.65rem 1rem;
+  border-radius: 0.5rem;
+  background: hsl(var(--hue-color), 75%, 46%);
+  color: #fff;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-align: center;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+.project-card__link:hover {
+  background: hsl(var(--hue-color), 75%, 39%);
+  box-shadow: 0 4px 12px rgba(14, 36, 49, 0.13);
+}
+.project-card__link:focus-visible {
+  outline: 3px solid var(--first-color);
+  outline-offset: 3px;
+}
+.project-card__link i {
+  font-size: 1.1rem;
+}
